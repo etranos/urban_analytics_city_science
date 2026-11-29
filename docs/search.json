@@ -330,7 +330,7 @@
     "href": "src/diversity.html#optimal-number-of-clusters-1",
     "title": "Diversity in cities",
     "section": "Optimal number of clusters",
-    "text": "Optimal number of clusters\n\nQuestion\nExplore what the 2 cluster solution tells us about London?",
+    "text": "Optimal number of clusters\n\n\n\n\n\n\nQuestion\n\n\nExplore what the 2 cluster solution tells us about London?",
     "crumbs": [
       "Lectures",
       "Diversity in cities"
@@ -407,7 +407,7 @@
     "href": "src/diversity.html#clusters-in-space-k-means-2",
     "title": "Diversity in cities",
     "section": "Clusters in space, k-means",
-    "text": "Clusters in space, k-means\n\nQuestion\nHow are the above ‘clusters in space’ different to the previous k-means clustering which ignored space?",
+    "text": "Clusters in space, k-means\n\n\n\n\n\n\nQuestion\n\n\nHow are the above ‘clusters in space’ different to the previous k-means clustering which ignored space?",
     "crumbs": [
       "Lectures",
       "Diversity in cities"

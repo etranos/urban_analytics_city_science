@@ -471,10 +471,12 @@ gridExtra::grid.arrange(p1, p2, p3, nrow = 1)
 
 ## Optimal number of clusters
 
-::: {.alert .alert-warning}
-**Question** 
+::: {.callout-note appearance="simple"}
+
+## Question
 
 Explore what the 2 cluster solution tells us about London?
+
 :::
 
 ```{r, eval=FALSE}
@@ -563,11 +565,13 @@ plot(london.firms.sample, col = sp.cluster$cluster)
 
 ## Clusters in space, *k*-means
 
-::: {.alert .alert-warning}
-**Question** 
+::: {.callout-note appearance="simple"}
+
+## Question
 
 How are the above 'clusters in space' different to the previous *k*-means
 clustering which ignored space?
+
 :::
 
 ## Clusters in space, HDBSCAN
