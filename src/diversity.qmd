@@ -61,7 +61,7 @@ Using more clear economics terminology [@fujita1989urban]:
 
 -   Diverse cities (heterogeneous agglomerations) enjoy economies of scope
 
--   Homogeneous agglomeration enjoy increasing returns from economies of scale
+-   Homogeneous agglomerations enjoy increasing returns from economies of scale
 
 ## On the ground
 
@@ -236,7 +236,10 @@ london.firms.sum %>% kbl() %>%
 You don't know what local authorities these codes refer to. You should download the codes and names and join them with your data from [here](https://geoportal.statistics.gov.uk/){target="_blank"}.
 :::
 
-::: callout-tip
+::: {.callout-note appearance="simple"}
+
+## Questions
+
 Discuss what we can learn from this exercise.
 
 Can you think of a way to understand how different these indices are among London's Local Authorities?
@@ -343,6 +346,7 @@ at its structure with `str(kclust)`, there are two useful thing to do:
 
 
 ```{r, echo=TRUE}
+set.seed(123) # for reproducibility
 kclust = kmeans(la.sic[,-1], centers = 10, nstart = 10) # be aware of the [,-1]
 str(kclust)
 ```
@@ -467,7 +471,9 @@ gridExtra::grid.arrange(p1, p2, p3, nrow = 1)
 
 ## Optimal number of clusters
 
-::: callout-tip
+::: {.alert .alert-warning}
+**Question** 
+
 Explore what the 2 cluster solution tells us about London?
 :::
 
@@ -557,12 +563,14 @@ plot(london.firms.sample, col = sp.cluster$cluster)
 
 ## Clusters in space, *k*-means
 
-::: callout-tip
+::: {.alert .alert-warning}
+**Question** 
+
 How are the above 'clusters in space' different to the previous *k*-means
 clustering which ignored space?
 :::
 
-## Clusters in space, hdbscan
+## Clusters in space, HDBSCAN
 
 **Hierarchical Density-Based Spatial Clustering of Applications with Noise**
 
@@ -580,7 +588,7 @@ clustering which ignored space?
 Resources: [SciKit-learn docs](https://hdbscan.readthedocs.io/en/latest/how_hdbscan_works.html){target="_blank"} and [dbscan package](https://cran.r-project.org/web/packages/dbscan/vignettes/hdbscan.html){target="_blank"}
 </small>
 
-## Clusters in space, hdbscan
+## Clusters in space, HDBSCAN
 
 ```{r, echo=TRUE}
 cl <- hdbscan(london.firms.sample, 
