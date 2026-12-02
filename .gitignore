@@ -8,7 +8,7 @@
 /lectures/*
 /practicals/*
 /data/*
-/marking/*
+/marking/
 .quarto/
 /src_help/
 /src_/
